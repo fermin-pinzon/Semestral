@@ -1,0 +1,21 @@
+/* css_grupo1.css */
+
+/* 9.1 - CSS FUENTE */
+body {
+  font-family: "Trebuchet MS", Arial, sans-serif;
+}
+
+/* 9.2 - CSS FONDO */
+body {
+  background-color: #003893;
+  color: white;
+}
+
+/* 9.3 - CSS LINK CON EFECTO */
+a {
+  color: #FCD116;
+}
+
+a:hover {
+  color: #CE1126;
+}
